@@ -330,3 +330,45 @@ buildGrid();
 const opening = openingWord();
 bigWord.textContent = opening.toUpperCase();
 suggestionMeta.textContent = 'Recommended opening word. Type it in, set colours, then get the next suggestion.';
+
+// ---- Theme handling ----
+const THEME_KEY = 'wsb-theme';
+const themeToggle = document.getElementById('theme-toggle');
+const themeIcon = document.getElementById('theme-icon');
+const app = document.querySelector('.app');
+
+const THEMES = ['device', 'light', 'dark'];
+let themeIndex = 0;
+
+function loadTheme() {
+  try {
+    const stored = localStorage.getItem(THEME_KEY);
+    if (stored && THEMES.includes(stored)) {
+      themeIndex = THEMES.indexOf(stored);
+    }
+  } catch (e) {
+    // localStorage unavailable; ignore
+  }
+  applyTheme();
+}
+
+function applyTheme() {
+  const theme = THEMES[themeIndex];
+  app.setAttribute('data-theme', theme);
+  themeIcon.textContent = theme === 'dark' ? '☀️' : '🌙';
+  themeToggle.setAttribute('aria-pressed', theme !== 'device');
+  try {
+    localStorage.setItem(THEME_KEY, theme);
+  } catch (e) {
+    // ignore
+  }
+}
+
+function cycleTheme() {
+  themeIndex = (themeIndex + 1) % THEMES.length;
+  applyTheme();
+}
+
+themeToggle.addEventListener('click', cycleTheme);
+
+loadTheme();
