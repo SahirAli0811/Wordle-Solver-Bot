@@ -41,9 +41,9 @@ open index.html    # macOS
 
 Because this is pure HTML/CSS/JS you can host it for free on:
 
-- **GitHub Pages** — push to a repo, enable Pages in Settings
-- **Netlify Drop** — drag the folder onto 
-- **Vercel** — connect your GitHub repo
+- **GitHub Pages** - push to a repo, enable Pages in Settings
+- **Netlify Drop** - drag the folder onto 
+- **Vercel** - connect your GitHub repo
 - Any static web host
 
 ## GitHub
@@ -60,4 +60,4 @@ Then enable GitHub Pages in the repo settings to get a live URL.
 
 ## License
 
-MIT — use it however you like.
+MIT - use it however you like.
