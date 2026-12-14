@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wordle Solver Bot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🤖 Wordle Solver Bot</h1>
+      <p class="subtitle">A bot that suggests the best Wordle guess based on your colour feedback.</p>
+    </header>
+
+    <!-- How to use -->
+    <section class="card how-to">
+      <h2>How to use</h2>
+      <ol>
+        <li>The bot suggests a word. Enter it in Wordle (or here).</li>
+        <li>Type the letters below and click each tile to set its colour:
+          <span class="chip green">Green</span> correct spot,
+          <span class="chip yellow">Yellow</span> wrong spot,
+          <span class="chip grey">Grey</span> not in word.</li>
+        <li>Click <strong>Suggest next word</strong> for the bot's best guess.</li>
+        <li>Repeat until you solve it (max 6 guesses).</li>
+      </ol>
+    </section>
+
+    <!-- Input grid -->
+    <section class="card grid-card">
+      <h2>Enter your guess &amp; feedback</h2>
+      <div class="controls">
+        <label for="guess-input">Guess (5 letters):</label>
+        <input type="text" id="guess-input" maxlength="5" spellcheck="false" autocomplete="off" autofocus />
+        <button id="set-btn" class="btn">Set colours</button>
+      </div>
+
+      <div class="grid" id="grid">
+        <!-- 5 tiles per row, 6 rows -->
+      </div>
+
+      <div class="legend" style="margin-top: 10px;">
+        <span class="chip green">● Green</span>
+        <span class="chip yellow">● Yellow</span>
+        <span class="chip grey">● Grey</span>
+        <span class="hint">Click a tile to cycle its colour</span>
+      </div>
+
+      <div class="actions" style="margin-top: 16px;">
+        <button id="suggest-btn" class="btn btn-primary">Suggest next word</button>
+        <button id="reset-btn" class="btn btn-outline">Reset</button>
+      </div>
+    </section>
+
+    <!-- Bot suggestion -->
+    <section class="card suggestion-card">
+      <h2>Bot's suggestion</h2>
+      <div class="suggestion" id="suggestion">
+        <div class="big-word" id="big-word">—</div>
+        <div class="muted" id="suggestion-meta">Enter your first guess above to get started.</div>
+      </div>
+      <div class="candidates" id="candidates" style="display:none;">
+        <div class="candidates-label">Possible words remaining:</div>
+        <div id="candidates-list"></div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Wordle Solver Bot — runs entirely in your browser. No server, no tracking.</p>
+    </footer>
+  </div>
+
+  <script src="words.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
