@@ -155,7 +155,7 @@ const WORD_LIST = [
   "slang","slant","slaps","slash","slate","slave","slavs","slay","sleep","sleet",
   "slept","slice","slick","slide","slime","slimy","slip","slit","slits","slobs",
   "sloes","slogs","slosh","slots","slump","slums","slung","slunk","slurp","slush",
-  "sluts","slyly","smack","small","smart","smash","smear","smell","smelt","smile",
+  "sluts","slyly","smack","small","smart","smash","smear","smell","smelt","smolt","smile",
   "smirk","smite","smith","smock","smoke","smoky","smote","snack","snail","snake",
   "snaky","snare","snark","snarl","sneak","sneer","snide","sniff","snipe","snips",
   "snobs","snotty","snowy","snuck","snuff","soapy","sober","socks","soda","sofas",
