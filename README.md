@@ -1,6 +1,6 @@
 # 🤖 Wordle Solver Bot
 
-A self-contained website that suggests the best Wordle guess based on your colour feedback. No server, no tracking — runs entirely in your browser.
+A self-contained website that suggests the best Wordle guess based on your colour feedback. No server, no tracking - runs entirely in your browser.
 
 ## How it works
 
@@ -42,7 +42,7 @@ open index.html    # macOS
 Because this is pure HTML/CSS/JS you can host it for free on:
 
 - **GitHub Pages** — push to a repo, enable Pages in Settings
-- **Netlify Drop** — drag the folder onto [netlify.com/drop](https://app.netlify.com/drop)
+- **Netlify Drop** — drag the folder onto 
 - **Vercel** — connect your GitHub repo
 - Any static web host
 
