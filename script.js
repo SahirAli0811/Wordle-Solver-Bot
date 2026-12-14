@@ -335,7 +335,7 @@ suggestionMeta.textContent = 'Recommended opening word. Type it in, set colours,
 const THEME_KEY = 'wsb-theme';
 const themeToggle = document.getElementById('theme-toggle');
 const themeIcon = document.getElementById('theme-icon');
-const app = document.querySelector('.app');
+const html = document.documentElement;
 
 const THEMES = ['device', 'light', 'dark'];
 let themeIndex = 0;
@@ -354,7 +354,7 @@ function loadTheme() {
 
 function applyTheme() {
   const theme = THEMES[themeIndex];
-  app.setAttribute('data-theme', theme);
+  html.setAttribute('data-theme', theme);
   // Dark theme -> sun icon; light/device -> moon icon
   themeIcon.textContent = theme === 'dark' ? '☀️' : '🌙';
   themeToggle.setAttribute('aria-pressed', theme !== 'device');

@@ -110,6 +110,7 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  background: var(--bg);
   transition: background 0.3s ease;
 }
 
