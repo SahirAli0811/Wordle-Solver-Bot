@@ -35,7 +35,7 @@ const WORD_LIST = [
   "delay","delta","density","depot","depth","derby","deter","diary","digit","diner",
   "dingo","dingo","diode","dirty","disco","ditch","diver","dodge","dozen","draft",
   "drain","drama","drawn","drawl","dream","dress","drift","drill","drink","drive",
-  "droll","drone","droop","drove","drown","drugs","drums","drunk","dryly","duplex",
+  "droll","drone","droop","dross","drove","drown","drugs","drums","drunk","dryly","duplex",
   "dwarf","dwell","dwell","eager","eagle","early","earth","easel","eaten","eater",
   "ebony","edema","edict","edify","elbow","elder","elect","elite","elope","elude",
   "email","embed","ember","emcee","empty","enact","endow","enemy","enjoy","enorm",
