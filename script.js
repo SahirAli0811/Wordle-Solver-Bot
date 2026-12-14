@@ -355,6 +355,7 @@ function loadTheme() {
 function applyTheme() {
   const theme = THEMES[themeIndex];
   app.setAttribute('data-theme', theme);
+  // Dark theme -> sun icon; light/device -> moon icon
   themeIcon.textContent = theme === 'dark' ? '☀️' : '🌙';
   themeToggle.setAttribute('aria-pressed', theme !== 'device');
   try {
